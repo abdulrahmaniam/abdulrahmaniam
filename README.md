@@ -35,12 +35,7 @@ A developer changing the world. By promoting Open-Source and Free thinking.
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-##  GitHub Stats
 
-<p>
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=abdulrahmaniam&show_icons=true&hide_rank=true&theme=dark&hide_border=true&cache_seconds=1800" alt="GitHub statistics" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdulrahmaniam&layout=compact&theme=dark&hide_border=true" alt="Most used languages" />
-</p>
 
 ##  Current Progress
 
