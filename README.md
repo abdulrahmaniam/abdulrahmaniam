@@ -1,7 +1,7 @@
 
 # Assalamu Alaikum, I'm AbdulRahman
 
-`Developer` · `Hack-Clubber` · `Founder` · `Entrepreneur`
+`Developer` · `Hack-Clubber` · `tryhard` · `inventor`
 
 A developer changing the world. By promoting Open-Source and Free thinking.
 
