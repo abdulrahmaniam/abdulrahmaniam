@@ -40,7 +40,7 @@ A developer changing the world. By promoting Open-Source and Free thinking.
 ##  Current Progress
 
 -  Learning game development, WordPress, business, and development in general.
--  Building PeaceProjection, OpinionPool, and new game and web experiments.
+-  Building PeaceProjection, OpinionPoll, and new game and web experiments.
 -  Collaborating with developers and Hack Club communities.
 
 ##  Certifications and programs
@@ -56,7 +56,7 @@ A developer changing the world. By promoting Open-Source and Free thinking.
 ### Products, platforms, and initiatives
 
 - **[PeaceProjection](https://peaceprojection.org)** — A youth-led Islamic initiative exploring how online life shapes attention, faith, relationships, and identity.
-- **[OpinionPool.pk](https://opinionpoll.pk/)** — A collaborative polling product for teams to ask better questions, share workspaces, and make room for every voice.
+- **[OpinionPoll.pk](https://opinionpoll.pk/)** — A collaborative polling product for teams to ask better questions, share workspaces, and make room for every voice.
 - **[MyStethoscope.pk](https://mystethoscope.pk/)** — Helping students, doctors, and hospitals compare and find stethoscopes.
 - **[FamilyCare.pk](https://familycare.pk/)** — Electromedicals Importer, Provider and a Brand for Quality and relibility
 
